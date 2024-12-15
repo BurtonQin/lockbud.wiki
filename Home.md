@@ -33,4 +33,7 @@ Rust has a wide range of applications, from operating systems to web apps. The b
 
 # Future of lockbud
 
-To make RAP, RUPTA and Charon have proposed their own pointer analysis tool.
+1. RAP, RUPTA and Charon have proposed their own pointer analysis tools. Make pointer analysis generic to be compatible with their pointer analysis tools.
+2. Migrate to StableMIR. According to https://github.com/rust-lang/rust-project-goals/pull/183, StableMIR may be published to crates.io in the next 6 months.
+3. Add support for channels operations and async Rust.
+4. Detect more bug patterns for atomic operations.
